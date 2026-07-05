@@ -1,0 +1,30 @@
+/* Список переваг ставлю в один ряд через Flexbox. */
+.features-list {
+  display: flex;
+  gap: 24px;
+}
+
+/* Ширина кожного пункту: 4 колонки і 3 проміжки по 24px між ними. */
+.features-item {
+  width: calc((100% - 72px) / 4);
+  background-color: #ffffff;
+}
+
+/* Нижній margin відділяє заголовок переваги від її опису. */
+.features-subtitle {
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+}
+
+/* Опис переваги має основний колір тексту і висоту рядка з макета. */
+.features-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #434455;
+}

@@ -1,0 +1,93 @@
+/* Базові стилі для всієї сторінки: головний шрифт, колір тексту і фон. */
+body {
+  font-family: "Roboto", sans-serif;
+  color: #434455;
+  background-color: #ffffff;
+}
+
+/* Container центрує контент і обмежує його ширину за макетом. */
+.container {
+  width: 1158px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Один спільний клас для секцій з однаковими вертикальними відступами. */
+.section {
+  padding: 120px 0;
+}
+
+/* Зображення роблю блочними, щоб під ними не було зайвого проміжку. */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* У посилань прибираю стандартне підкреслення. */
+a {
+  text-decoration: none;
+}
+
+/* Скидаю стандартні маркери і відступи списків. */
+ul,
+ol {
+  margin: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+/* Скидаю зовнішні відступи заголовків і абзаців, щоб керувати ними самому. */
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+/* Спільний стиль для видимих заголовків секцій Team і Portfolio. */
+.section-title {
+  margin-bottom: 72px;
+  color: #2e2f42;
+  font-size: 36px;
+  line-height: 1.11;
+  text-align: center;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+}
+
+/* Загальний стиль логотипа, а кольори другої частини змінюються окремо. */
+.logo {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #4d5ae5;
+}
+
+/* Друга частина логотипа в хедері темна, як у макеті. */
+.logo-studio-header {
+  color: #2e2f42;
+}
+
+/* Address за замовчуванням курсивний, тому прибираю курсив. */
+address {
+  font-style: normal;
+}
+
+/* Ховаю заголовок візуально, але залишаю його для семантики і скрінрідерів. */
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  margin: -1px;
+}

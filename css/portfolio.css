@@ -1,0 +1,38 @@
+/* Portfolio роблю flex-сіткою, щоб картки переносились на другий ряд. */
+.portfolio-list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 48px;
+}
+
+/* 3 картки в ряд: віднімаю 2 проміжки по 24px і ділю на 3. */
+.portfolio-card {
+  width: calc((100% - 48px) / 3);
+  background-color: #ffffff;
+}
+
+/* Рамка є тільки навколо нижньої текстової частини картки, без верхньої межі. */
+.portfolio-content {
+  padding: 32px 16px;
+  border: 1px solid #e7e9fc;
+  border-top: none;
+}
+
+/* Назву проєкту відділяю від типу роботи нижнім margin. */
+.portfolio-title {
+  margin-bottom: 8px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* Категорія роботи: App, Marketing або Design. */
+.portfolio-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}

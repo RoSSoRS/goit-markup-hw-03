@@ -1,0 +1,43 @@
+/* Секція команди має світлий фон, щоб відрізнятися від інших блоків. */
+.team {
+  background-color: #f4f4fd;
+}
+
+/* Картки команди розташовую горизонтально через Flexbox. */
+.team-list {
+  display: flex;
+  gap: 24px;
+}
+
+/* 4 картки в ряд: від загальної ширини віднімаю 3 проміжки по 24px. */
+.team-card {
+  width: calc((100% - 72px) / 4);
+  border-radius: 0 0 4px 4px;
+  background-color: #ffffff;
+}
+
+/* Padding створює внутрішній відступ між текстом картки і її краями. */
+.team-content {
+  padding: 32px 0;
+}
+
+/* Ім'я відділяю від посади нижнім margin. */
+.team-name {
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+  text-align: center;
+}
+
+/* Посада має основний розмір тексту і вирівнюється по центру. */
+.team-position {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #434455;
+  text-align: center;
+}

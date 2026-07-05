@@ -1,0 +1,8 @@
+/* main.css збирає всі CSS-файли в одному місці, щоб в HTML підключати тільки його. */
+@import "./common.css";
+@import "./header.css";
+@import "./hero.css";
+@import "./features.css";
+@import "./team.css";
+@import "./portfolio.css";
+@import "./footer.css";

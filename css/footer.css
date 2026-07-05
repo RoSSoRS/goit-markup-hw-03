@@ -1,0 +1,30 @@
+/* Footer має темний фон і внутрішні вертикальні відступи. */
+.page-footer {
+  padding: 100px 0;
+  background-color: #2e2f42;
+}
+
+/* Логотип у футері роблю inline-block, щоб margin-bottom працював коректно. */
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+/* Перша частина логотипа у футері залишається синьою. */
+.footer-logo span:first-child {
+  color: #4d5ae5;
+}
+
+/* Друга частина логотипа у футері світла, бо фон темний. */
+.logo-studio-footer {
+  color: #f4f4fd;
+}
+
+/* Обмежую ширину тексту, щоб рядки були як у макеті. */
+.footer-text {
+  max-width: 264px;
+  color: #f4f4fd;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}

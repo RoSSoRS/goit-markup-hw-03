@@ -1,0 +1,77 @@
+/* Header має білий фон і тонку нижню рамку за макетом. */
+.page-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e7e9fc;
+}
+
+/* Вирівнюю навігацію і контакти в один горизонтальний ряд. */
+.header-container {
+  display: flex;
+  align-items: center;
+}
+
+/* Логотип і меню також стоять в одному рядку. */
+.header-nav {
+  display: flex;
+  align-items: center;
+}
+
+/* Відсуваю меню від логотипа на потрібну відстань. */
+.header-nav .logo {
+  margin-right: 76px;
+}
+
+/* Меню роблю через Flexbox, а gap задає проміжки між посиланнями. */
+.nav-list {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+/* Padding у посиланнях формує висоту хедера без фіксованої height. */
+.nav-link {
+  display: block;
+  padding: 24px 0;
+  color: #2e2f42;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* При наведенні і фокусі посилання стає синім. */
+.nav-link:hover,
+.nav-link:focus {
+  color: #404bbf;
+}
+
+/* Контакти притискаю вправо за допомогою margin-left: auto. */
+.header-address {
+  margin-left: auto;
+}
+
+/* Email і телефон ставлю в один ряд з однаковою відстанню. */
+.address-list {
+  display: flex;
+  gap: 40px;
+}
+
+/* Контактні посилання мають ті самі вертикальні падінги, що й меню. */
+.address-link {
+  display: block;
+  padding: 24px 0;
+  color: #434455;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.address-link:hover,
+.address-link:focus {
+  color: #404bbf;
+}
