@@ -10,14 +10,8 @@
   align-items: center;
 }
 
-/* Логотип і меню також стоять в одному рядку. */
-.header-nav {
-  display: flex;
-  align-items: center;
-}
-
 /* Відсуваю меню від логотипа на потрібну відстань. */
-.header-nav .logo {
+.logo {
   margin-right: 76px;
 }
 

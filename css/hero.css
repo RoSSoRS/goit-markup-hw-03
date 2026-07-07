@@ -18,10 +18,11 @@
 
 /* Кнопку роблю блочною і центрую через margin: 0 auto. */
 .hero-button {
-  display: block;
+  display: block; /* Змінив з inline-block Кнопка змістилася вліво, 
+  тому що властивість margin: 0 auto; працює для вирівнювання по центру лише тоді,
+   коли елемент має блочну поведінку (display: block). Для display: inline-block це правило не діє. */
   min-width: 169px;
-  height: 56px;
-  margin: 0 auto;
+  margin: 0 auto; /* Тепер центрує ідеально без height */
   padding: 16px 32px;
   border: none;
   border-radius: 4px;
